@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 version=MAIN
+=======
+version=A
+>>>>>>> branch-a
