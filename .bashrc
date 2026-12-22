@@ -115,3 +115,4 @@ if ! shopt -oq posix; then
     . /etc/bash_completion
   fi
 fi
+export WIN_IP=$(ip route show default | awk '{print $3}'); export JENKINS_URL=http://$WIN_IP:8080
